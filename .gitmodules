@@ -1,0 +1,3 @@
+[submodule "xiota"]
+	path = xiota
+	url = https://github.com/Nax/xiota
